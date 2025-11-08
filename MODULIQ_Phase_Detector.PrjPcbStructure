@@ -1,0 +1,3 @@
+Record=TopLevelDocument|FileName=MODULIQ_Phase_Detector.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=MODULIQ_Phase_Detector.SchDoc|Designator=U_Fast_PD_Regulator|SchDesignator=U_Fast_PD_Regulator|FileName=Fast_PD_Regulator.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=Fast_PD_Regulator.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=MODULIQ_Phase_Detector.SchDoc|Designator=U_SPI_IFC|SchDesignator=U_SPI_IFC|FileName=SPI_IFC.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=SPI_IFC.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
